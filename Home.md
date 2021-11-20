@@ -1,4 +1,4 @@
-<h2 align="center">How To Install</h2>
+<h1 align="center">How To Install</h1>
 
 1. Download the [library](https://github.com/themixray/ew32g/archive/refs/heads/main.zip)
 2. Put library near the `main.py`
