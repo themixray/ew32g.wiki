@@ -4,7 +4,12 @@
 2. Put library near the `main.py`
 3. Complete!
 
-**The folder tree should look like this**
+<p align="center">
+  <b>
+    The folder tree should look like this
+  </b>
+</p>
+
 ```
 project
 ├───main.py
