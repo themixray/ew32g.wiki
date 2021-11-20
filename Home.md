@@ -49,3 +49,4 @@
 ### [Docs](https://ew32g.readme.io/docs)
 ## [Docs](https://ew32g.readme.io/docs)
 # [Docs](https://ew32g.readme.io/docs)
+[Up](https://github.com/themixray/ew32g/wiki#docs)
