@@ -18,3 +18,24 @@ project
     ├───window.py
     └───__init__.py
 ```
+<h1 align="center">Getting Started</h1>
+<p align="center">
+  Resize and center calculator.
+</p>
+```python
+import ew32g
+
+win = ew32g.window('Calculator')
+win.resize(456,654)
+win.center()
+```
+<p align="center">
+  Maximize and screenshot console.
+</p>
+```python
+import ew32g
+
+ew32g.console.maximize()
+ew32g.console.screenshot('console.png')
+```
+
