@@ -22,6 +22,7 @@ project
 <p align="center">
   Resize and center calculator.
 </p>
+
 ```python
 import ew32g
 
@@ -29,9 +30,11 @@ win = ew32g.window('Calculator')
 win.resize(456,654)
 win.center()
 ```
+
 <p align="center">
   Maximize and screenshot console.
 </p>
+
 ```python
 import ew32g
 
