@@ -1,3 +1,11 @@
+<h1 align="center">Initialization</h1>
+<p align="center">Finding window by title.</p>
+
+```python
+ew32g.window(title)
+```
+Returns **window**
+
 <h1 align="center">Get window hwnd</h1>
 <p align="center">HWND is a "handle to a window" and is part of the Win32 API.</p>
 
